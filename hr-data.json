@@ -1,0 +1,175 @@
+{
+    "employees": [
+        {
+            "EmpID": "E001",
+            "Name": "Rahul",
+            "Gender": "Male",
+            "Age": 29,
+            "Department": "IT",
+            "JobRole": "Developer",
+            "Education": "B.Tech",
+            "JoiningDate": "2020-06-15",
+            "Salary": 45000,
+            "City": "Hyderabad"
+        },
+        {
+            "EmpID": "E002",
+            "Name": "Sneha",
+            "Gender": "Female",
+            "Age": 31,
+            "Department": "HR",
+            "JobRole": "HR Manager",
+            "Education": "MBA",
+            "JoiningDate": "2019-03-10",
+            "Salary": 52000,
+            "City": "Chennai"
+        },
+        {
+            "EmpID": "E003",
+            "Name": "Arjun",
+            "Gender": "Male",
+            "Age": 26,
+            "Department": "Sales",
+            "JobRole": "Sales Exec",
+            "Education": "BBA",
+            "JoiningDate": "2021-01-05",
+            "Salary": 30000,
+            "City": "Bangalore"
+        },
+        {
+            "EmpID": "E004",
+            "Name": "Priya",
+            "Gender": "Female",
+            "Age": 28,
+            "Department": "IT",
+            "JobRole": "Tester",
+            "Education": "B.Tech",
+            "JoiningDate": "2020-09-20",
+            "Salary": 40000,
+            "City": "Hyderabad"
+        },
+        {
+            "EmpID": "E005",
+            "Name": "Kiran",
+            "Gender": "Male",
+            "Age": 35,
+            "Department": "Finance",
+            "JobRole": "Accountant",
+            "Education": "M.Com",
+            "JoiningDate": "2018-07-11",
+            "Salary": 48000,
+            "City": "Mumbai"
+        }
+    ],
+    "attrition": [
+        {
+            "EmpID": "E001",
+            "Attrition": "No",
+            "AttritionDate": "-",
+            "Reason": "-"
+        },
+        {
+            "EmpID": "E002",
+            "Attrition": "No",
+            "AttritionDate": "-",
+            "Reason": "-"
+        },
+        {
+            "EmpID": "E003",
+            "Attrition": "Yes",
+            "AttritionDate": "2023-11-10",
+            "Reason": "Better Opportunity"
+        },
+        {
+            "EmpID": "E004",
+            "Attrition": "No",
+            "AttritionDate": "-",
+            "Reason": "-"
+        },
+        {
+            "EmpID": "E005",
+            "Attrition": "Yes",
+            "AttritionDate": "2023-08-15",
+            "Reason": "Personal Reasons"
+        }
+    ],
+    "performance": [
+        {
+            "EmpID": "E001",
+            "ReviewYear": 2023,
+            "PerformanceScore": 4,
+            "Promotion": "Yes",
+            "TrainingHours": 20,
+            "ProjectsHandled": 3
+        },
+        {
+            "EmpID": "E002",
+            "ReviewYear": 2023,
+            "PerformanceScore": 5,
+            "Promotion": "Yes",
+            "TrainingHours": 15,
+            "ProjectsHandled": 2
+        },
+        {
+            "EmpID": "E003",
+            "ReviewYear": 2023,
+            "PerformanceScore": 3,
+            "Promotion": "No",
+            "TrainingHours": 10,
+            "ProjectsHandled": 4
+        },
+        {
+            "EmpID": "E004",
+            "ReviewYear": 2023,
+            "PerformanceScore": 4,
+            "Promotion": "No",
+            "TrainingHours": 18,
+            "ProjectsHandled": 2
+        },
+        {
+            "EmpID": "E005",
+            "ReviewYear": 2023,
+            "PerformanceScore": 5,
+            "Promotion": "Yes",
+            "TrainingHours": 12,
+            "ProjectsHandled": 3
+        }
+    ],
+    "attendance": [
+        {
+            "EmpID": "E001",
+            "Month": "Jan",
+            "WorkingDays": 22,
+            "PresentDays": 20,
+            "LeaveDays": 2
+        },
+        {
+            "EmpID": "E002",
+            "Month": "Jan",
+            "WorkingDays": 22,
+            "PresentDays": 21,
+            "LeaveDays": 1
+        },
+        {
+            "EmpID": "E003",
+            "Month": "Jan",
+            "WorkingDays": 22,
+            "PresentDays": 18,
+            "LeaveDays": 4
+        },
+        {
+            "EmpID": "E004",
+            "Month": "Jan",
+            "WorkingDays": 22,
+            "PresentDays": 19,
+            "LeaveDays": 3
+        },
+        {
+            "EmpID": "E005",
+            "Month": "Jan",
+            "WorkingDays": 22,
+            "PresentDays": 20,
+            "LeaveDays": 2
+        }
+    ]
+}
